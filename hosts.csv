@@ -1,0 +1,28 @@
+FISH_ID;genus;species;life_stage;death_date;location;start_sample;fish_fixed;paras_screening;remarks;collection;lat_origin;long_origin
+INBO.MF.06;Misgurnus;fossilis;adult;;INBO;fish;frozen;24.07.2024;;recent;;
+INBO.MF.09;Misgurnus;fossilis;adult;;INBO;fish;frozen;24.07.2024;;recent;;
+INBO.MF.11;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;18.11.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.12;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;27.11.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.13;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;28.11.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.14;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;28.11.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.15;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;19.11.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.16;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;28.11.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.17;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;01.12.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.18;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;28.11.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.19;Misgurnus;fossilis;juvenile;15.06.2023;INBO;fish;etoh;28.11.2024;;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.21;Misgurnus;fossilis;adult;30.10.2024;INBO;fish;fresh-frozen;30.10.2024;fish sacrificed in buffered MS222 and freshly screened. Breeding adult individual.;recent;"50°57'34.4""N";"5°17'16.9""E"
+INBO.MF.22;Misgurnus;fossilis;adult;20.10.2024;INBO;fish;etoh;04.11.2024;;recent;"51°41'22.6""N";"5°00'20.1""E"
+INBO.MF.23;Misgurnus;fossilis;adult;20.10.2024;INBO;fish;etoh;04.11.2024;;recent;"51°41'22.6""N";"5°00'20.1""E"
+INBO.MF.24;Misgurnus;fossilis;adult;09.05.2024;INBO;head;frozen;18.11.2024;;recent;"51°19'30.6""N";"5°06'34.6""E"
+INBO.MF.25;Misgurnus;fossilis;adult;09.05.2024;INBO;head;frozen;18.11.2024;;recent;"51°19'30.6""N";"5°06'34.6""E"
+INBO.MF.26;Misgurnus;fossilis;adult;21.05.2024;INBO;head;frozen;19.11.2024;;recent;"51°19'30.6""N";"5°06'34.6""E"
+INBO.MF.27;Misgurnus;fossilis;adult;21.05.2024;INBO;head;frozen;19.11.2024;;recent;"51°19'30.6""N";"5°06'34.6""E"
+BE-RBINS-VZ-Pisces-17881_1;Misgurnus;fossilis;adult;01.08.1973;Zonhoven;fish;formol;03.12.2024;gills flushed, skin inspected. Lambert coordinates.;historical;50.992358;5.366432
+BE-RBINS-VZ-Pisces-17881_2;Misgurnus;fossilis;adult;01.08.1973;Zonhoven;fish;formol;03.12.2024;gills flushed, skin inspected. Lambert coordinates.;historical;50.992358;5.366432
+BE-RBINS-VZ-Pisces-5607;Misgurnus;fossilis;adult;1942;Fort Philip, Bas-Escaut;fish;formol;03.12.2024;gills flushed, skin inspected. Lambert coordinates.;historical;51.315316;4.272619
+BE-RBINS-VZ-Pisces-28534_1;Misgurnus;fossilis;adult;25.07.1932;Diest;fish;formol;03.12.2024;gills flushed, skin inspected. Lambert coordinates.;historical;50.984981;5.060698
+BE-RBINS-VZ-Pisces-28534_2;Misgurnus;fossilis;adult;25.07.1932;Diest;fish;formol;03.12.2024;gills flushed, skin inspected. Lambert coordinates.;historical;50.984981;5.060698
+BE-RBINS-VZ-Pisces-1504B;Misgurnus;fossilis;adult;21.02.1881;Belgium;fish;formol;03.12.2024;gills flushed, skin inspected;historical;NA;NA
+BE-RBINS-VZ-Pisces-1186C;Misgurnus;fossilis;adult;20.04.1883;"""Achat Bernheim""";fish;formol;03.12.2024;gills flushed, skin inspected;historical;NA;NA
+BE-RBINS-VZ-Pisces-1186_1;Misgurnus;fossilis;adult;12.05.1881;"""de Pauw""";fish;formol;03.12.2024;gills flushed, skin inspected;historical;NA;NA
+BE-RBINS-VZ-Pisces-1186_2;Misgurnus;fossilis;adult;12.05.1881;"""de Pauw""";fish;formol;03.12.2024;gills flushed, skin inspected;historical;NA;NA
